@@ -14,7 +14,7 @@
     python nsa_unpacker.py extract game/arc.nsa -o out --ext .mp3
     python nsa_unpacker.py verify  game/arc.nsa
 
-纯标准库实现，Python 3.8+ 即可，无需安装任何依赖。
+纯标准库实现，Python 3.10+ 即可（CI 覆盖 3.10 / 3.12 / 3.13），无需安装任何依赖。
 
 版权声明：本工具只解析你自己拥有的归档文件的结构，不附带、不下载任何游戏资源。
 请仅将其用于备份自己合法拥有的游戏、提取自己创作的素材，或做格式研究。
