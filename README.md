@@ -1,5 +1,8 @@
 # nsa_unpacker
 
+![tests](https://github.com/smmssm227o/nsa-unpacker/actions/workflows/tests.yml/badge.svg)
+
+
 NScripter 引擎 `.nsa` 资源归档的查看与解包工具。**纯 Python 标准库，零依赖**，
 一个文件就能跑。
 
