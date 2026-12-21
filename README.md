@@ -32,7 +32,7 @@ $ python nsa_unpacker.py info arc.nsa
 
 ## 安装
 
-不需要安装。复制 `nsa_unpacker.py` 到任何有 Python 3.8+ 的机器上即可：
+不需要安装。复制 `nsa_unpacker.py` 到任何有 Python 3.10+ 的机器上即可：
 
 ```bash
 python nsa_unpacker.py --version
